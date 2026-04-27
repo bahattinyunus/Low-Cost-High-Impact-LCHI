@@ -1,5 +1,3 @@
-
-
 ## 🏛️ LCHI Felsefesi: "Yalın Harp ve Teknolojik Stoacılık"
 
 LCHI, sadece kod ve donanım değil, bir **zihniyet devrimidir.** Bizim felsefemiz şu üç temel sütun üzerine inşa edilmiştir:
@@ -41,8 +39,6 @@ Tarih boyunca devler (Goliath), ağır zırhları ve pahalı kılıçlarıyla ka
 
 LCHI, savunmayı bir "prestij gösterişi" olmaktan çıkarıp bir **verimlilik sanatı** haline getirir. Biz burada sadece silah araştırmıyoruz; **gücün ekonomisini** yeniden yazıyoruz.
 
-
-
 ## 🌪️ LCHI: "The Great Equalizer" (Büyük Eşitleyici)
 
 ### 4. Sosyo-Teknik Derinlik: Teknolojinin Demokratikleşmesi
@@ -67,27 +63,40 @@ LCHI, "Bireysel Kahramanlık" dönemini bitirip "Kolektif Dehşet" dönemini ba�
 
 ---
 
-### 7. Teknik "Deep-Dive" Modülleri (Genişletilmiş)
+### 7. Teknik Manifest ve Uygulama (Blueprint)
 
-#### 7.1. Bilişsel Yük Dağıtımı (Cognitive Offloading)
-İnsan operatörün üzerindeki yükü azaltmak için:
-* **Hafifletilmiş SLAM (Simultaneous Localization and Mapping):** Lidar yerine, iki ucuz kameradan derinlik haritası çıkaran algoritmalar.
-* **Otonom Avlanma:** İletişim koptuğunda (Jamming durumunda), görüntü işleme ile önceden tanımlanmış hedef silüetlerini tanıyıp terminal safhaya kendi başına geçebilen mantık setleri.
+Bu depoda uygulanan sistem mimarisi, LCHI prensiplerinin dijital izdüşümüdür:
 
-#### 7.2. Enerji Asimetrisi
-* **Hibrit İtki:** Menzili artırmak için sivil benzinli motorlarla elektrikli motorların kombinasyonu.
-* **Enerji Hasadı:** Bekleme modundayken güneş panelleri veya ortamdaki RF enerjisini kullanarak aylarca pusuda bekleyebilen "uyuyan" birimler.
+#### 📂 Repository Haritası
+*   `core/`: Sistemin zekası. Swarm algoritmaları ve Vision motoru.
+*   `dashboard/`: Sıfır bağımlılıklı, düşük kaynak tüketen taktik izleme arayüzü.
+*   `docs/`: Doktrinel ve mimari derinlik.
+*   `Makefile`: Tek komutla operasyona hazır olma (Automation of War).
 
----
-
-### 8. Gelecek Tahminleri: "Post-Industrial Defense"
-2030'lu yıllara gelindiğinde, savunma bakanlıklarının bütçelerinin yarısının "Harcanabilir Teknolojiler" klasörüne gideceğini öngörüyoruz.
-* **Görünmez Ordu:** Binlerce küçük, ucuz ve pasif sensörden oluşan bir "deniz", içine giren her pahalı platformu saniyeler içinde deşifre edecektir.
-* **Yazılım Savaşları:** Aynı donanıma sahip iki gücün savaşını, kimin "maliyet-etkin kodunun" daha optimize olduğu belirleyecektir.
+#### 🛡️ Mühendislik Kararları
+1.  **Sıfır Bağımlılık Politikası:** Dashboard, Node.js veya hantal frameworkler gerektirmeden, ham HTML/JS ile çalışır. Düşman siber sahasında internet erişimi olmadan da ayaktadır.
+2.  **Modüler Şeffaflık:** Her modül bağımsızdır. `Vision` modülü çökse bile `Swarm` motoru körlemesine hedefe ilerlemeye devam eder.
+3.  **Hafifletilmiş Algoritmalar:** Karmaşık SLAM kütüphaneleri yerine, kenar cihazlarda (Edge) çalışan optimize edilmiş Python/C++ mantıkları önceliklendirilir.
 
 ---
 
-### 9. Katkı Sağlama Protokolü (The Contributor's Code)
+### 8. Sibernetik Asabiyet (Cyber-Cohesion)
+
+LCHI sistemleri için **Asabiyet**, üniteler arasındaki sosyal bağın dijital karşılığıdır. 
+*   **Dijital Dayanışma:** Bir ünite darbe aldığında, son telemetrisini en yakınındaki ünitelere aktarır. Bilgi, üniteden daha değerlidir.
+*   **Gönüllü Feda:** Sürünün geneli için kritik bir engeli aşmak amacıyla bazı üniteler kendilerini kurban (Decoy) olarak atayabilir.
+
+---
+
+### 9. Gelecek Yol Haritası (Strategic Roadmap)
+
+*   [ ] **GNSS-Independent Navigation:** GPS sinyalinin olmadığı ormanlık/yeraltı alanlarda sadece optik akışla (Optical Flow) seyrüsefer.
+*   [ ] **Energy Harvesting 2.0:** Havada asılı kalırken ortamdaki RF sinyallerinden güç devşiren pasif sensör ağları.
+*   [ ] **Cross-Domain Swarm:** Deniz üstü, hava ve kara birimlerinin aynı taktik ağda (Mesh) birleşmesi.
+
+---
+
+### 10. Katkı Sağlama Protokolü (The Contributor's Code)
 Bu repoya katkı sağlamak istiyorsan, şu üç soruyu kendine sormalısın:
 1.  Bu çözüm, mevcut en ucuz çözüm mü?
 2.  Bu çözüm, bir çocuğun bile anlayabileceği kadar basit mi?
@@ -101,5 +110,3 @@ Bu repoya katkı sağlamak istiyorsan, şu üç soruyu kendine sormalısın:
 Tarih, altından kılıçlar yapanların, taş atanlar tarafından mağlup edildiği hikayelerle doludur. LCHI, o taşı atomlarına kadar analiz edip, en etkili açıyla fırlatanların kütüphanesidir.
 
 **"Savaşın ekonomisini değiştiremeyen, savaşı kazanamaz."**
-
----
