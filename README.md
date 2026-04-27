@@ -1,3 +1,5 @@
+![LCHI Tactical Banner](public/assets/banner.png)
+
 ## 🏛️ LCHI Felsefesi: "Yalın Harp ve Teknolojik Stoacılık"
 
 LCHI, sadece kod ve donanım değil, bir **zihniyet devrimidir.** Bizim felsefemiz şu üç temel sütun üzerine inşa edilmiştir:
