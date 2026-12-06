@@ -112,3 +112,7 @@ Bu repoya katkı sağlamak istiyorsan, şu üç soruyu kendine sormalısın:
 Tarih, altından kılıçlar yapanların, taş atanlar tarafından mağlup edildiği hikayelerle doludur. LCHI, o taşı atomlarına kadar analiz edip, en etkili açıyla fırlatanların kütüphanesidir.
 
 **"Savaşın ekonomisini değiştiremeyen, savaşı kazanamaz."**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
